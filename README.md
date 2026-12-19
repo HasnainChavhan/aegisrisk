@@ -1,4 +1,8 @@
-# 💳 Secure-Audit — Credit Risk Scoring System
+# AegisRisk — Explainable Credit Risk Research
+
+**Portfolio scope:** Research prototype only; not a lending decision service. Metrics below are historical claims, not reproduced or independently validated.
+
+[Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104-green?logo=fastapi)](https://fastapi.tiangolo.com)
@@ -19,7 +23,7 @@ Financial institutions lose billions annually to loan defaults. This system pred
 - **Increase approval rates** for low-risk applicants previously declined
 - **Comply with regulations** via SHAP-powered explainability (GDPR, ECOA)
 
-**Target metric: AUC-ROC > 0.85** ✅ (Achieved: 0.88)
+**Research target: AUC-ROC > 0.85.** The prior experiment's claimed measurements are not verified by this portfolio audit; do not treat them as a validated benchmark.
 
 ---
 
