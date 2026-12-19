@@ -1,6 +1,8 @@
 # AegisRisk — Explainable Credit Risk Research
 
-**Portfolio scope:** Research prototype only; not a lending decision service. Metrics below are historical claims, not reproduced or independently validated.
+A credit-risk research prototype using XGBoost, feature preprocessing, MLflow and SHAP explanations to explore interpretable classification on experimental datasets.
+
+**Current status:** Research prototype only; not a lending decision service. Metrics below are historical claims, not reproduced or independently validated.
 
 [Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
@@ -16,7 +18,7 @@
 
 ---
 
-## 📌 Business Problem
+## Business Problem
 
 Financial institutions lose billions annually to loan defaults. This system predicts the probability of default for loan applications, enabling lenders to:
 - **Reduce bad loans** by rejecting high-risk applicants
@@ -27,7 +29,7 @@ Financial institutions lose billions annually to loan defaults. This system pred
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -63,19 +65,19 @@ Financial institutions lose billions annually to loan defaults. This system pred
 
 ---
 
-## ✨ Features
+## Features
 
-- 🎯 **XGBoost** with **Optuna** HPO (20 trials, StratifiedKFold CV)
-- ⚖️ **SMOTE** for class imbalance (realistic ~20% default rate)
-- 🔍 **SHAP TreeExplainer** — per-prediction feature importance
-- 📊 **MLflow** tracking — experiments, params, metrics, model registry
-- 🚀 **FastAPI** with single + batch prediction endpoints
-- 🐳 **Docker** ready — `docker-compose up`
-- ✅ **pytest** test suite with performance threshold checks
+- **XGBoost** with **Optuna** HPO (20 trials, StratifiedKFold CV)
+- **SMOTE** for class imbalance (realistic ~20% default rate)
+- **SHAP TreeExplainer** — per-prediction feature importance
+- **MLflow** tracking — experiments, params, metrics, model registry
+- **FastAPI** with single + batch prediction endpoints
+- **Docker** ready — `docker-compose up`
+- **pytest** test suite with performance threshold checks
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -91,7 +93,7 @@ Financial institutions lose billions annually to loan defaults. This system pred
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # 1. Clone
@@ -114,7 +116,7 @@ docker-compose up --build
 
 ---
 
-## 📡 API Reference
+## API Reference
 
 ### POST `/predict`
 ```json
@@ -139,7 +141,7 @@ Response:
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 | Metric | Score |
 |--------|-------|
@@ -151,7 +153,7 @@ Response:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 secure-audit/
