@@ -97,8 +97,8 @@ Financial institutions lose billions annually to loan defaults. This system pred
 
 ```bash
 # 1. Clone
-git clone https://github.com/HasnainChavhan/secure-audit
-cd secure-audit
+git clone https://github.com/HasnainChavhan/aegisrisk
+cd aegisrisk
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -156,7 +156,7 @@ Response:
 ## Project Structure
 
 ```
-secure-audit/
+aegisrisk/
 ├── src/
 │   ├── data/generate_data.py       # Synthetic loan dataset
 │   ├── features/feature_engineering.py  # sklearn Pipeline
